@@ -1,0 +1,20 @@
+# Terraform files
+*.tfstate
+.tfstate.
+.terraform/
+.terraform.lock.hcl
+
+# Crash logs
+crash.log
+
+# Sensitive override files
+
+*.pem
+*.key
+*.env
+
+# Editor files
+*.swp
+*.swo
+.idea/
+.vscode/
